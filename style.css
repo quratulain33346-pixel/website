@@ -1,0 +1,109 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: white;
+}
+@media (min-width:100px) and (max-width:1500){
+    header{
+    display: flex;
+    }
+    #navbar{
+        display: flex;
+    }
+    #logo{
+        display: inline;
+    }
+    .sc{
+        display: flex;
+    }
+}
+@media (max-width:900px){
+    .logo{
+        display: none;
+    }
+    .scearch{
+        display:none;
+    }
+}
+body{
+    width: 100vw;
+    height: 100vh;
+}
+#navbar{
+    height: 60px;
+    background-color: #0f1111;
+}
+.one{
+    height: 50px;
+    width: 40px;
+}
+.scearch{
+    background-color:#f08804;
+    width:60px ;
+}
+#logo{
+    color:#f08804;
+    font-size: 25px;
+}
+a{
+    margin-left: 50px;
+    margin-right: 170px;
+    text-decoration: none;
+}
+.container {
+    width: 100%;
+    padding: 1rem;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+.container img{
+    width: 300px;
+    height: 400px;
+    border-radius:5px;
+    display: inline;
+
+}
+.card {
+    width: 350px;
+    border: 1px solid black;
+}
+B{
+    color: RED;
+}
+h1{
+    color: black;
+    
+}
+h4{
+    color: black;
+}
+.add{
+    background-color: black;
+    height:20px;
+    width:100px;
+    margin-right: 10PX;
+}
+.buy{
+    background-color: white;
+    color:black;
+    height:20px;
+    width:100px;
+    margin-right: 10PX;
+}
+b{
+    color: black;
+}
+.pkr{
+    color: black;
+}
+.footer {
+    width: 100%;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    background-color: #0f1111;
+    color: white;
+    text-align: center;
+}
